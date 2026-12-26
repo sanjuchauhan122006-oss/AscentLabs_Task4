@@ -65,6 +65,79 @@ Through this task, I practiced Java Collections, Object-Oriented Programming, mo
 - Store expense records in a database.
 - Develop a graphical user interface.
 
+## How to Run
+
+1. Install Java JDK on your system.
+2. Open the project folder in Visual Studio Code.
+3. Open MessBillSplitter.java.
+4. Click the Run button.
+5. Enter the number of members and their names.
+6. Enter expense details, including payer, amount
+   and purpose.
+7. View the expense summary, individual balances
+   and payment settlement.
+
+## Sample Run
+
+```text
+Enter number of members: 4
+Enter member name: SANJU
+Enter member name: RANJU
+Enter member name: HRITIK
+Enter member name: RONIT
+Enter number of expenses: 2
+
+Expense 1
+Paid by: SANJU
+Enter amount: 1500
+Enter purpose: DINNER
+
+Expense 2
+Paid by: RANJU
+Enter amount: 1000
+Enter purpose: SNACKS
+
+===== EXPENSE HISTORY =====
+SANJU paid Rs. 1500.00 for DINNER
+RANJU paid Rs. 1000.00 for SNACKS
+
+===== BILL SUMMARY =====
+Total expense: Rs. 2500.00
+Share per member: Rs. 625.00
+
+===== MEMBER BALANCES =====
+SANJU will receive Rs. 875.00
+RANJU will receive Rs. 375.00
+HRITIK owes Rs. 625.00
+RONIT owes Rs. 625.00
+
+===== PAYMENT SETTLEMENT =====
+HRITIK pays SANJU Rs. 625.00
+RONIT pays SANJU Rs. 250.00
+RONIT pays RANJU Rs. 375.00
+
+Settlement calculation completed.
+```
+
+## Reflection
+
+I developed a Mess Bill Splitter using Java to
+calculate shared expenses and simplify payments
+among group members.
+
+This task helped me understand ArrayList, HashMap,
+classes, objects, loops and conditional statements.
+
+I used ArrayList to store members and expenses,
+and HashMap to maintain individual balances.
+
+The settlement logic matches members who owe money
+with members who need to receive money.
+
+In the future, I would like to add unequal expense
+splitting, better input validation, expense categories
+and permanent expense storage.
+
 ## Developed By
 
 Sanju Chauhan
